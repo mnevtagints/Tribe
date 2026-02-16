@@ -1,5 +1,5 @@
 [project]
-name = "interview-contest-chunking"
+name = "df-chunking"
 version = "0.3.0"
 requires-python = ">=3.10"
 dependencies = ["pandas>=2.0"]
